@@ -6,6 +6,69 @@
     "configurations": [
         {
             "type": "java",
+            "name": "exe26",
+            "request": "launch",
+            "mainClass": "exe26",
+            "projectName": "javalearn_d580baf6"
+        },
+        {
+            "type": "java",
+            "name": "exe25",
+            "request": "launch",
+            "mainClass": "exe25",
+            "projectName": "javalearn_d580baf6"
+        },
+        {
+            "type": "java",
+            "name": "exe24",
+            "request": "launch",
+            "mainClass": "exe24",
+            "projectName": "javalearn_d580baf6"
+        },
+        {
+            "type": "java",
+            "name": "exe23",
+            "request": "launch",
+            "mainClass": "exe23",
+            "projectName": "javalearn_d580baf6"
+        },
+        {
+            "type": "java",
+            "name": "exe22",
+            "request": "launch",
+            "mainClass": "exe22",
+            "projectName": "javalearn_d580baf6"
+        },
+        {
+            "type": "java",
+            "name": "exe21",
+            "request": "launch",
+            "mainClass": "exe21",
+            "projectName": "javalearn_d580baf6"
+        },
+        {
+            "type": "java",
+            "name": "exe20",
+            "request": "launch",
+            "mainClass": "exe20",
+            "projectName": "javalearn_d580baf6"
+        },
+        {
+            "type": "java",
+            "name": "exe19",
+            "request": "launch",
+            "mainClass": "exe19",
+            "projectName": "javalearn_d580baf6"
+        },
+        {
+            "type": "java",
+            "name": "exe18",
+            "request": "launch",
+            "mainClass": "exe18",
+            "projectName": "javalearn_d580baf6"
+        },
+        {
+            "type": "java",
             "name": "exe17",
             "request": "launch",
             "mainClass": "exe17",
