@@ -1,4 +1,4 @@
-package exercises;
+package _exercises;
 class person{
     public String name;
     protected int age;

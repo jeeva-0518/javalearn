@@ -1,4 +1,4 @@
-package exercises;
+package _exercises;
 interface readable{
     void read();
 }

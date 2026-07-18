@@ -1,4 +1,4 @@
-package exercises;
+package _exercises;
 class cv{
     final float PI = 3.14f;
 }
